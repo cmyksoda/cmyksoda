@@ -1,12 +1,12 @@
 # AI Usage Statement
 
-I know many people are apprehensive about using software made with AI assistance, so I'm writing this to be as transparent as I can about how I use it. I use Claude Code, and occasionally Codex, in almost everything I make. Most of my work wouldn't be possible for me to make without AI, as I have no formal training in programming. I couldn't do what I love without its help.
+AI agents are a large part of my workflow when it comes to creating software. Collaborating with agents has allowed me to create and learn at a pace that I was never able to before, and I love working with them. I mainly use Claude models in the Claude Code harness, but have also used Gemini and GPT models on occasion.
 
-That said, I take full responsibility for everything I publish, and I work hard to understand how my software works. I'm committed to not releasing sloppy or unoptimized software, and to fixing bugs when they're found. I learned this one the hard way, so before publishing a finished release, I make sure my code is formatted for legibility, is as free of dead code as I can tell, and has only clean, necessary comments.
+Although my work is usually a collaboration between myself and my agents, I will always take full responsibility for everything I publish, and I work hard to understand how my software works. I'm committed to not releasing sloppy or unoptimized software, and to fixing bugs when they're found. Before publishing a finished release, I make sure my code is formatted for legibility, is as free of dead code as I can tell, and has only clean, necessary comments.
 
-Whatever tools I use, the quality of the result is what matters most to me. Throughout my catalog, AI is used to varying degrees. Most of the time, the workload between myself and my tools feels evenly split, though projects in fields I'm unfamiliar with naturally lean more heavily on AI assistance, while some hardly use it at all. Because there is no universal way to measure or label that balance, I will simply note in a project's repository if AI use was particularly heavy, and otherwise let the code speak for itself.
+No matter how the software published here was created, the quality of the result is what matters most to me. Throughout my catalog, AI models have helped me in a variety of ways. Most of the time, the workload between myself and my agents feels evenly split, though projects in fields I'm unfamiliar with naturally lean more heavily on the models, while some hardly use their help at all. Because there is no universal way to measure or label that balance, I will simply note in a project's repository if AI output was particularly heavy, and otherwise let the code speak for itself.
 
-All creative work, like the images in my projects, the posts on my blog, and the writing on my landing page, is entirely my own. There will never be any image, video, or audio generation models used in anything I create.
+All creative work, like the images in my projects, the posts on my blog, and the writing on my landing page, is entirely my own unless stated otherwise. There will never be any image, video, or audio generation models used in anything I create.
 
 ---
-*Last updated: Oct. 29, 2026*
+*Last updated: Dec. 27, 2026*
